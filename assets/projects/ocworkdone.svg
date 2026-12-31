@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-labelledby="t d">
+ <title id="t">OCWorkDone</title><desc id="d">A productivity toolbox for repetitive tasks, including passport photo processing.</desc>
+ <rect x="1" y="1" width="618" height="208" rx="18" fill="#171820" stroke="#d9dbe3" stroke-opacity=".2"/>
+ <circle cx="20" cy="20" r="4" fill="#ff706d"/><circle cx="34" cy="20" r="4" fill="#f1c65a"/><circle cx="48" cy="20" r="4" fill="#56c98b"/><text x="310" y="24" text-anchor="middle" fill="#858897" font-family="Arial,sans-serif" font-size="11">ocworkdone / utilities</text>
+ <path d="M22 42h576" stroke="#ffffff" stroke-opacity=".1"/>
+ <g transform="translate(68 66)">
+  <rect x="2" y="7" width="112" height="92" rx="14" fill="#232532" stroke="#aaaefa" stroke-opacity=".65"/>
+  <rect x="18" y="23" width="32" height="41" rx="4" fill="#daddf1"/><circle cx="34" cy="36" r="6" fill="#7779a5"/><path d="M22 56q12-17 24 0" fill="#7779a5"/>
+  <path d="M59 36h39M59 48h31M59 60h35" stroke="#aeb2c0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M23 78h73" stroke="#898cf2" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <text x="230" y="94" fill="#f5f5f8" font-family="Arial,sans-serif" font-size="30" font-weight="700">OCWorkDone</text>
+ <text x="230" y="126" fill="#b9bbc5" font-family="Arial,sans-serif" font-size="15">Productivity tools for repetitive tasks</text>
+ <text x="230" y="151" fill="#b9bbc5" font-family="Arial,sans-serif" font-size="13">Includes passport photo processing</text>
+ <rect x="230" y="166" width="92" height="25" rx="12" fill="#262838"/><text x="276" y="183" text-anchor="middle" fill="#c2c5ff" font-family="Arial,sans-serif" font-size="11">PROJECT</text>
+</svg>

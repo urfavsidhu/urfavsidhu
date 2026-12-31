@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="t d">
+  <title id="t">Sidharth Sharma — Full Stack Developer Aspirant</title>
+  <desc id="d">BCA student at PSIT, Kanpur. GitHub username at urfavsidhu.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111318"/><stop offset="1" stop-color="#1d1e29"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#9aa7ff"/><stop offset="1" stop-color="#89d8ed"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#7779ef" stop-opacity=".22"/><stop offset="1" stop-color="#7779ef" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="348" rx="24" fill="url(#bg)" stroke="#d5d8e0" stroke-opacity=".18"/>
+  <ellipse cx="1000" cy="160" rx="350" ry="260" fill="url(#halo)"/>
+  <path d="M25 2h1150" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+  <path d="M25 49h1150" stroke="#fff" stroke-opacity=".08"/>
+  <circle cx="29" cy="25" r="5" fill="#ff6b68"/><circle cx="47" cy="25" r="5" fill="#f6c65b"/><circle cx="65" cy="25" r="5" fill="#52c882"/>
+  <text x="600" y="29" text-anchor="middle" fill="#a7a9b5" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.7">PROFILE / URFAVSIDHU</text>
+  <text x="62" y="135" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="51" font-weight="700">Sidharth Sharma</text>
+  <text x="65" y="181" fill="#c7c9d3" font-family="Arial, sans-serif" font-size="24">Full Stack Developer Aspirant</text>
+  <rect x="65" y="207" width="56" height="3" rx="1.5" fill="url(#edge)"/>
+  <text x="65" y="249" fill="#e3e5ec" font-family="Arial, sans-serif" font-size="17">BCA Student · PSIT, Kanpur</text>
+  <text x="65" y="293" fill="#9fa3b2" font-family="Arial, sans-serif" font-size="15">GitHub  <tspan fill="#b7bcff">@urfavsidhu</tspan></text>
+  <g transform="translate(780 87)">
+    <rect width="345" height="196" rx="15" fill="#15161d" stroke="#ffffff" stroke-opacity=".14"/>
+    <path d="M0 40h345" stroke="#ffffff" stroke-opacity=".1"/>
+    <circle cx="22" cy="20" r="4" fill="#ff6b68"/><circle cx="37" cy="20" r="4" fill="#f6c65b"/><circle cx="52" cy="20" r="4" fill="#52c882"/>
+    <text x="73" y="24" fill="#888b98" font-family="Arial, sans-serif" font-size="12">about-me.md</text>
+    <text x="24" y="78" fill="#aeb4ff" font-family="Consolas, monospace" font-size="14">$ whoami</text>
+    <text x="24" y="108" fill="#e7e8ed" font-family="Consolas, monospace" font-size="14">student, builder, learner</text>
+    <text x="24" y="143" fill="#aeb4ff" font-family="Consolas, monospace" font-size="14">$ focus</text>
+    <text x="24" y="173" fill="#e7e8ed" font-family="Consolas, monospace" font-size="14">useful applications</text>
+  </g>
+</svg>

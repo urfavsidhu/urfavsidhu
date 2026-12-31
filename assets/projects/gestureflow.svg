@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-labelledby="t d">
+ <title id="t">GestureFlow</title><desc id="d">Computer vision and hand gesture based computer control.</desc>
+ <rect x="1" y="1" width="618" height="208" rx="18" fill="#171820" stroke="#d9dbe3" stroke-opacity=".2"/>
+ <circle cx="20" cy="20" r="4" fill="#ff706d"/><circle cx="34" cy="20" r="4" fill="#f1c65a"/><circle cx="48" cy="20" r="4" fill="#56c98b"/><text x="310" y="24" text-anchor="middle" fill="#858897" font-family="Arial,sans-serif" font-size="11">gestureflow / vision</text>
+ <path d="M22 42h576" stroke="#ffffff" stroke-opacity=".1"/>
+ <g transform="translate(66 62)" fill="none" stroke="#b8bcff" stroke-width="3" stroke-linecap="round">
+  <path d="M39 92V44c0-8 12-8 12 0v26-48c0-9 13-9 13 0v47-40c0-9 13-9 13 0v42-30c0-8 13-8 13 0v44c0 22-17 39-39 39H48c-14 0-24-7-30-19L8 96c-5-10 8-17 14-8z"/>
+  <circle cx="51" cy="44" r="3" fill="#b8bcff"/><circle cx="64" cy="22" r="3" fill="#b8bcff"/><circle cx="77" cy="28" r="3" fill="#b8bcff"/><circle cx="90" cy="40" r="3" fill="#b8bcff"/>
+ </g>
+ <text x="230" y="94" fill="#f5f5f8" font-family="Arial,sans-serif" font-size="30" font-weight="700">GestureFlow</text>
+ <text x="230" y="126" fill="#b9bbc5" font-family="Arial,sans-serif" font-size="15">Computer vision · hand gesture control</text>
+ <rect x="230" y="151" width="92" height="25" rx="12" fill="#262838"/><text x="276" y="168" text-anchor="middle" fill="#c2c5ff" font-family="Arial,sans-serif" font-size="11">PROJECT</text>
+</svg>

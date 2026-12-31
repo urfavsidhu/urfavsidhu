@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="t d">
+  <title id="t">About Sidharth</title><desc id="d">Code editor styled card summarizing Sidharth's BCA studies and development interests.</desc>
+  <rect x="1" y="1" width="998" height="228" rx="18" fill="#f6f7f9" stroke="#d9dce4"/>
+  <rect x="1" y="1" width="998" height="42" rx="18" fill="#eceef2"/><path d="M1 25v18h998V25" fill="#eceef2"/><path d="M1 43h998" stroke="#d9dce4"/>
+  <circle cx="23" cy="22" r="5" fill="#ff6b68"/><circle cx="41" cy="22" r="5" fill="#f6c65b"/><circle cx="59" cy="22" r="5" fill="#52c882"/>
+  <text x="500" y="27" text-anchor="middle" fill="#727786" font-family="Arial,sans-serif" font-size="12">about-sidharth.md</text>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="30" y="82" fill="#7779b8">01</text><text x="70" y="82" fill="#7666b4"># About me</text>
+    <text x="30" y="116" fill="#7779b8">02</text><text x="70" y="116" fill="#30333c">BCA student at PSIT, Kanpur.</text>
+    <text x="30" y="150" fill="#7779b8">03</text><text x="70" y="150" fill="#30333c">Interested in full stack development, programming, and databases.</text>
+    <text x="30" y="184" fill="#7779b8">04</text><text x="70" y="184" fill="#30333c">Learning by building practical applications and improving fundamentals.</text>
+  </g>
+</svg>
