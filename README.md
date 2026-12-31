@@ -25,13 +25,21 @@ I’m Sidharth Sharma, a BCA student at PSIT in Kanpur. I’m interested in full
 <td width="50%" valign="top">
 <img src="assets/projects/gestureflow.svg" width="100%" alt="GestureFlow project card" />
 
-Computer vision and hand gestures for computer control.
+Windows webcam app for computer control with hand gestures. Its README describes MediaPipe Hands tracking and mouse, volume, media, and scrolling controls.
+
+**Stack:** Python · MediaPipe · Windows APIs
+
+[Source code](https://github.com/urfavsidhu/GestureFlow)
 
 </td>
 <td width="50%" valign="top">
 <img src="assets/projects/ocworkdone.svg" width="100%" alt="OCWorkDone project card" />
 
-A productivity toolbox for repetitive tasks, including passport photo processing.
+A local-first productivity toolbox with a passport photo maker and other everyday task tools.
+
+**Stack:** Java · Spring Boot · React · TypeScript · Vite · Tailwind CSS
+
+[Source code](https://github.com/urfavsidhu/oc-work-done) · [Live demo](https://ocworkdone.vercel.app)
 
 </td>
 </tr>
@@ -48,6 +56,8 @@ A habit tracking and routine management application.
 
 A digital zoo visitor guide with animal, path, and facility exploration.
 
+**Stack:** TypeScript · React · TanStack Start · Supabase
+
 [Live demo](https://myzoo-navigator.vercel.app) · [Source code](https://github.com/urfavsidhu/myzoo-navigator)
 </td>
 </tr>
@@ -57,7 +67,7 @@ A digital zoo visitor guide with animal, path, and facility exploration.
 
 Verified from my existing profile materials. Backend frameworks and database products are not listed because I haven’t verified specific technologies to name here.
 
-<img src="assets/tech-stack.svg" width="100%" alt="Languages: C, C++, Python, JavaScript. Frontend: HTML, CSS, JavaScript. Tools: Git, GitHub, Visual Studio Code, Vercel. Backend and database technologies not specified." />
+<img src="assets/tech-stack.svg" width="100%" alt="Languages: C, C++, Python, JavaScript, TypeScript, Java. Frontend: HTML, CSS, React, Vite, Tailwind CSS. Backend: Java and Spring Boot. Database: Supabase PostgreSQL. Tools: Git, GitHub, Visual Studio Code, Vercel." />
 
 ## GitHub activity
 
