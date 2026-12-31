@@ -23,7 +23,7 @@ I’m Sidharth Sharma, a BCA student at PSIT in Kanpur. I’m interested in full
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/projects/gestureflow.svg" width="100%" alt="GestureFlow project card" />
+<img src="assets/projects/gestureflow.png" width="100%" alt="GestureFlow hand tracking demo showing hand landmarks and cursor control" />
 
 Windows webcam app for computer control with hand gestures. Its README describes MediaPipe Hands tracking and mouse, volume, media, and scrolling controls.
 
@@ -33,7 +33,7 @@ Windows webcam app for computer control with hand gestures. Its README describes
 
 </td>
 <td width="50%" valign="top">
-<img src="assets/projects/ocworkdone.svg" width="100%" alt="OCWorkDone project card" />
+<img src="assets/projects/ocworkdone.png" width="100%" alt="OCWorkDone one-click productivity toolbox and passport photo processing" />
 
 A local-first productivity toolbox with a passport photo maker and other everyday task tools.
 
@@ -45,14 +45,14 @@ A local-first productivity toolbox with a passport photo maker and other everyda
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/projects/dailyhabits.svg" width="100%" alt="DailyHabits project card" />
+<img src="assets/projects/dailyhabits.png" width="100%" alt="DailyHabits streak dashboard and habit tracking interface" />
 
 A habit tracking and routine management application.
 
 [Live demo](https://daily-habit-tracker-teal-three.vercel.app)
 </td>
 <td width="50%" valign="top">
-<img src="assets/projects/smart-zoo-navigator.svg" width="100%" alt="Smart Zoo Navigator project card" />
+<img src="assets/projects/smart-zoo-navigator.png" width="100%" alt="Smart Zoo Navigator Kanpur zoo adventure and map interface" />
 
 A digital zoo visitor guide with animal, path, and facility exploration.
 
