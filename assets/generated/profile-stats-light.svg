@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="title desc">
+  <title id="title">Public GitHub statistics for @urfavsidhu</title>
+  <desc id="desc">Public repository count, stars across public repositories, followers, and top languages by bytes in non-fork public repositories: TypeScript · Python · Java · CSS.</desc>
+  <rect x="1" y="1" width="998" height="222" rx="20" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="24" y="39" fill="#5968D6" font-family="Arial,sans-serif" font-size="18" font-weight="700">GitHub activity</text>
+  <g transform="translate(24 78)"><rect width="294" height="86" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/><text x="18" y="32" fill="#59636E" font-family="Arial,sans-serif" font-size="13">Public repositories</text><text x="18" y="66" fill="#1F2328" font-family="Arial,sans-serif" font-size="25" font-weight="700">13</text></g><g transform="translate(342 78)"><rect width="294" height="86" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/><text x="18" y="32" fill="#59636E" font-family="Arial,sans-serif" font-size="13">Stars on public repositories</text><text x="18" y="66" fill="#1F2328" font-family="Arial,sans-serif" font-size="25" font-weight="700">4</text></g><g transform="translate(660 78)"><rect width="294" height="86" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/><text x="18" y="32" fill="#59636E" font-family="Arial,sans-serif" font-size="13">Followers</text><text x="18" y="66" fill="#1F2328" font-family="Arial,sans-serif" font-size="25" font-weight="700">6</text></g>
+  <text x="24" y="198" fill="#59636E" font-family="Arial,sans-serif" font-size="13">Top languages by repository bytes: TypeScript · Python · Java · CSS</text>
+</svg>

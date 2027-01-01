@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sidharth Sharma · Full Stack Developer Aspirant</title>
+  <desc id="desc">BCA student at PSIT in Kanpur. GitHub username at urfavsidhu.</desc>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <path d="M23 52h1154" stroke="#D0D7DE"/>
+  <circle cx="28" cy="27" r="5" fill="#CF222E"/><circle cx="46" cy="27" r="5" fill="#9A6700"/><circle cx="64" cy="27" r="5" fill="#1A7F37"/>
+  <text x="600" y="31" text-anchor="middle" fill="#59636E" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.2">URFAVSIDHU · PROFILE</text>
+  <text x="64" y="139" fill="#1F2328" font-family="Arial,sans-serif" font-size="54" font-weight="700">Sidharth Sharma</text>
+  <text x="67" y="183" fill="#5968D6" font-family="Arial,sans-serif" font-size="23" font-weight="600">Full Stack Developer Aspirant</text>
+  <text x="67" y="229" fill="#59636E" font-family="Arial,sans-serif" font-size="16">BCA · PSIT, Kanpur</text>
+  <text x="67" y="279" fill="#59636E" font-family="Arial,sans-serif" font-size="14">GitHub  <tspan fill="#5968D6">@urfavsidhu</tspan></text>
+  <rect x="866" y="91" width="274" height="164" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <text x="1003" y="155" text-anchor="middle" fill="#5968D6" font-family="Consolas,monospace" font-size="50" font-weight="700">&lt;/&gt;</text>
+</svg>

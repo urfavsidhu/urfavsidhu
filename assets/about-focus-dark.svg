@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">About and current focus</title><desc id="desc">BCA student interested in programming, databases and practical applications. Current focus: programming fundamentals and full stack projects.</desc>
+  <rect x="1" y="1" width="1198" height="238" rx="20" fill="#0D1117" stroke="#30363D"/>
+  <rect x="18" y="18" width="566" height="204" rx="16" fill="#161B22" stroke="#30363D"/>
+  <rect x="602" y="18" width="580" height="204" rx="16" fill="#161B22" stroke="#30363D"/>
+  <rect x="42" y="42" width="32" height="3" rx="1.5" fill="#A5B4FC"/>
+  <text x="42" y="72" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">ABOUT</text>
+  <text x="42" y="113" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="20" font-weight="700">BCA student at PSIT, Kanpur.</text>
+  <text x="42" y="147" fill="#8B949E" font-family="Arial,sans-serif" font-size="15">Interested in programming, databases, full stack</text>
+  <text x="42" y="171" fill="#8B949E" font-family="Arial,sans-serif" font-size="15">development, and practical applications.</text>
+  <rect x="626" y="42" width="32" height="3" rx="1.5" fill="#A5B4FC"/>
+  <text x="626" y="72" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">CURRENT FOCUS</text>
+  <text x="626" y="113" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="20" font-weight="700">Learn by making useful things.</text>
+  <text x="626" y="147" fill="#8B949E" font-family="Arial,sans-serif" font-size="15">Strengthening programming fundamentals and</text>
+  <text x="626" y="171" fill="#8B949E" font-family="Arial,sans-serif" font-size="15">exploring full stack workflows through projects.</text>
+</svg>
