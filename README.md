@@ -1,12 +1,14 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg" />
-  <source media="(max-width: 500px) and (prefers-color-scheme: light)" srcset="assets/hero-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Sidharth Sharma, Full Stack Developer Aspirant and BCA student at PSIT, Kanpur" />
-</picture>
+<a href="https://sidharthsharma.vercel.app">
+  <picture>
+    <source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg" />
+    <source media="(max-width: 500px) and (prefers-color-scheme: light)" srcset="assets/hero-light-mobile.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-light.svg" width="100%" alt="Sidharth Sharma, Full Stack Developer Aspirant and BCA student at PSIT, Kanpur" />
+  </picture>
+</a>
 
 <br />
 
